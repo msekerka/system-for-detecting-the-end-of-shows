@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "class_map": {
+    "0": "negative",
+    "1": "positive"
+  },
+  "meta": {
+    "source_csv": "\\\\server\\dataset\\sample\\labelled-transitions\\marks_combined2.csv",
+    "col": "seg_uri",
+    "sibling_exts": ".ts",
+    "allow_missing_label1": "False",
+    "max_class0_mult": "None",
+    "sample_seed": "42",
+    "class0_before_sampling": "338534"
+  },
+  "samples": [
+    {
+      "id": 0,
+      "path": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20\\1732057207-001J-01561442-00979305.ts",
+      "label": 1,
+      "basename": "1732057207-001J-01561442-00979305.ts",
+      "parent_dir": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20",
+      "size": 740908,
+      "exists": true
+    },
+    {
+      "id": 1,
+      "path": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20\\1732059857-001J-01561707-00979570.ts",
+      "label": 1,
+      "basename": "1732059857-001J-01561707-00979570.ts",
+      "parent_dir": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20",
+      "size": 905408,
+      "exists": true
+    },
+    {
+      "id": 2,
+      "path": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20\\1732059967-001J-01561718-00979581.ts",
+      "label": 1,
+      "basename": "1732059967-001J-01561718-00979581.ts",
+      "parent_dir": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20",
+      "size": 768168,
+      "exists": true
+    },
+    {
+      "id": 3,
+      "path": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20\\1732062607-001J-01561982-00979845.ts",
+      "label": 1,
+      "basename": "1732062607-001J-01561982-00979845.ts",
+      "parent_dir": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20",
+      "size": 928720,
+      "exists": true
+    },
+    {
+      "id": 4,
+      "path": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20\\1732062727-001J-01561994-00979857.ts",
+      "label": 1,
+      "basename": "1732062727-001J-01561994-00979857.ts",
+      "parent_dir": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20",
+      "size": 678116,
+      "exists": true
+    },
+    {
+      "id": 5,
+      "path": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20\\1732065367-001J-01562258-00980121.ts",
+      "label": 1,
+      "basename": "1732065367-001J-01562258-00980121.ts",
+      "parent_dir": "\\\\server\\dataset\\sample\\Channel_1\\2024-11-20",
+      "size": 950528,
+      "exists": true
+    }
+  ]
+}
